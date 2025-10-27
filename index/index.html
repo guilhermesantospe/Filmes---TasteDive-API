@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filmes - TasteDive API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1> Recomendações de Filmes</h1>
+    <p>Descubra filmes parecidos com o seu favorito!</p>
+
+    <div class="search-area">
+      <input type="text" id="movieInput" placeholder="Digite o nome do filme">
+      <button id="searchBtn">Buscar</button>
+    </div>
+
+    <div class="filters">
+      <label>Quantidade de resultados:</label>
+      <select id="limitSelect">
+        <option value="5">5</option>
+        <option value="10">10</option>
+        <option value="15">15</option>
+      </select>
+    </div>
+
+    <div id="results"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
